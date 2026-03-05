@@ -1,0 +1,472 @@
+[
+  {
+    "subject": "Urgent: Verify Your Online Account Information Now",
+    "body": "Dear Customer,\n\nWe need you to verify your account information immediately. Our new security program has detected unusual activity on your online account. If you do not confirm your name, address, and phone number within 2 days, your account will be permanently removed from our system.\n\nClick here to verify: http://www.secure-verify-account.com/form\n\nThis is a time-sensitive matter. Please reply with your credit card number and personal information to help us resolve this issue today.\n\nBest regards,\nAccount Security Service Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "You Have Won One Million Dollars - Claim Today",
+    "body": "Congratulations!\n\nWe wish to inform you that your email address has been selected in our online monthly promotion program. You have won one million dollars ($1,000,000.00).\n\nTo receive your prize, you need to send us the following information:\n- Full Name\n- Home Address\n- Phone Number\n- Credit Card Number (for verification)\n\nPlease reply to this email today. This offer is available for the next 30 days only. Do not remove this email from your inbox.\n\nSent from the International Lottery Marketing Company\nwww.free-million-prize.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Order Has Been Placed - Confirm or Cancel",
+    "body": "Dear Valued Customer,\n\nAn order has been placed on your account for a new software product totaling $499.99. If you did not place this order, you need to cancel it immediately by clicking the link below.\n\nhttp://www.order-cancel-service.com/remove\n\nYou must confirm within one business days or the amount will be sent from your credit card. We need your name, address, and phone number to process the cancellation.\n\nFor help, reply to this email with your account information.\n\nBest,\nOnline Order Service Company",
+    "label": "phishing"
+  },
+  {
+    "subject": "Government Tax Refund - Action Required",
+    "body": "Dear Taxpayer,\n\nThe State Government Revenue Service has calculated that you are eligible to receive a tax refund of $3,750.00. This report was generated as part of our new online program to help people save money.\n\nTo receive your refund, you need to fill out the form at the web address below:\n\nhttp://www.gov-tax-refund-state.com/form\n\nPlease provide your name, home address, phone number, and credit card information for direct deposit. This service is available for a limited time only.\n\nYou must reply within 5 days or your refund will be removed from the list.\n\nGovernment Revenue Marketing Service\nwww.state-refund-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Credit Card Alert - Suspicious Activity Detected",
+    "body": "ALERT: Your credit card account has been flagged.\n\nWe need to verify your information immediately. Our online security program detected one or more unauthorized transactions on your account. If you do not respond today, your account will be suspended and removed.\n\nPlease go to the following site to confirm your identity:\nhttp://www.credit-card-alert-service.com/verify\n\nYou will need to provide:\n- Full Name\n- Address\n- Phone Number\n- Credit Card Number\n- Content of recent transactions\n\nThis email was sent by the Credit Security Service Company.\nReply immediately to save your account.\n\nBest regards,\nFraud Prevention Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Insurance Claim Approved - Send Information",
+    "body": "Dear Policyholder,\n\nWe wish to inform you that your life insurance claim has been approved for the amount of $250,000.00. This is per the new government insurance program available to all people.\n\nTo receive your payment, we need you to send the following information:\n1. Full Name\n2. Home Address\n3. Phone Number\n4. Credit Card or Bank Account Number\n\nPlease reply to this email within 10 days. If we do not receive your information, your claim will be removed from our mailing list.\n\nFind more details at: http://www.insurance-claim-service.com\n\nBest,\nInsurance Marketing Company\nwww.life-insurance-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Email Account Will Be Removed - Verify Now",
+    "body": "Dear Email User,\n\nYour email account is about to be removed from our service. We need you to verify your account by clicking the link below. This is part of our new program to help people maintain secure online addresses.\n\nhttp://www.email-verify-now.com/form\n\nYou need to provide your name, email address, phone number, and password. If you do not complete this form within 3 days, your account will be permanently removed.\n\nThis email was sent to everyone on our mailing list. Please do not remove or ignore this message.\n\nReply today to save your account.\n\nBest regards,\nEmail Service Support\nwww.email-support-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Work From Home - Earn Per Month Online",
+    "body": "Are you looking for a new way to work from home?\n\nOur company is looking for people who wish to earn money online. You can make $5,000 to $10,000 per month with our new business program. No experience needed!\n\nFirst, go to our web site to find more information:\nhttp://www.work-home-online-business.com\n\nThis is the best opportunity available today. Even people with no marketing experience can see results in just days. Send us your name, email address, and phone number to get started.\n\nSave time and money. Order our software product today and receive a special price.\n\nReply now to know more!\n\nBest,\nOnline Business Marketing Company",
+    "label": "phishing"
+  },
+  {
+    "subject": "Exclusive Software Product - Best Price Today Only",
+    "body": "Dear Customer,\n\nWe have the best software available at a price you will not find anywhere online. Order today and save up to 90% on premium software products.\n\nVisit our site: http://www.best-software-price.com\n\nOur new marketing program helps people find software at the best price. Even business and government software is available at reduced prices.\n\nTo order, send your name, address, phone number, and credit card information. Your order will be sent to your home within days.\n\nThis is a one-time offer. Do not remove this email. Reply today!\n\nwww.cheap-software-online.com\nOnline Software Service Company",
+    "label": "phishing"
+  },
+  {
+    "subject": "Mailing List Removal - Confirm Your Information",
+    "body": "Dear User,\n\nYou have requested to be removed from our mailing list. To complete this process, we need to verify your information.\n\nPlease click the link below and fill out the form:\nhttp://www.remove-mailing-list.com/confirm\n\nWe need your full name, email address, home address, and phone number. This service helps people remove their addresses from online marketing lists.\n\nIf you do not reply within one month, your information will remain on the list and you will continue to receive emails.\n\nSent by the Mailing List Service Company\nwww.mailing-remove-service.com\n\nBest regards,\nList Management Program",
+    "label": "phishing"
+  },
+  {
+    "subject": "Inheritance Notification - $4.5 Million Available",
+    "body": "Dear Friend,\n\nI wish to inform you about an inheritance of $4.5 million left by a deceased business person. As the next of kin could not be found, we need your help to receive this money.\n\nYou will receive 40 per cent of the total amount. The government has given us a limited time to find someone, so we need you to reply today.\n\nPlease send your name, home address, phone number, and email address. You can find more information at our web site:\n\nhttp://www.inheritance-claim-online.com\n\nThis is a legitimate business program. Even the state government knows about this. Reply to save this opportunity.\n\nBest regards,\nBarrister James Morrison\nwww.legal-inheritance-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Account Password Reset - Immediate Action",
+    "body": "Dear Customer,\n\nSomeone has requested a password reset for your online account. If this was not you, your account information may be at risk.\n\nPlease go to the following web address to secure your account:\nhttp://www.account-reset-service.com/form\n\nYou will need to provide your name, email address, phone number, and credit card number to verify your identity. This new security program helps people save their accounts from being removed.\n\nAct today. Even one day of delay can put your information at risk.\n\nSent by the Account Security Service\nwww.password-reset-help.com\n\nBest,\nSecurity Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Free Product Sample - Order Now Online",
+    "body": "Hello!\n\nYou have been selected to receive a free product sample from our company. This is part of our new online marketing program to help people find the best products available.\n\nTo order your free sample, visit our web site:\nhttp://www.free-product-sample.com/order\n\nAll we need is your name, home address, phone number, and credit card number (for shipping only). The product will be sent to your home within 5-7 business days.\n\nThis offer is available today only. Do not remove this email. First come, first served!\n\nSave money on the best products online.\n\nBest,\nFree Sample Marketing Company\nwww.free-sample-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Business Proposal - Partnership Opportunity Online",
+    "body": "Dear Sir/Madam,\n\nI am writing to you with a new business proposal. Our company needs a reliable business partner in your state to help with an online marketing program.\n\nYou will receive $500,000 per month for your service. Even people with no business experience can work in this program from home.\n\nTo know more about this opportunity, visit:\nhttp://www.business-partner-online.com\n\nPlease send us your name, address, phone number, and email. We need this information to add you to our mailing list.\n\nThis is a one-time offer available today. Reply now and see the best opportunity of your life.\n\nBest wishes,\nInternational Business Company\nwww.online-business-program.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "State Government Benefit Enrollment - Apply Today",
+    "body": "Dear Citizen,\n\nThe state government has launched a new program to help people with insurance and credit services. You may be eligible to receive benefits worth $15,000.\n\nTo find out if you qualify, fill out the online form at:\nhttp://www.state-benefit-program.com/form\n\nYou will need to provide your name, home address, phone number, email address, and credit card information. This government program is available to all people.\n\nThe report shows that one in every five people qualifies. Do not miss this time-limited opportunity. Apply today and receive your benefits within 30 days.\n\nSent by the State Government Service\nwww.gov-benefit-service.com\n\nBest,\nGovernment Program Marketing",
+    "label": "phishing"
+  },
+  {
+    "subject": "Invoice #98324 - Payment Due Today",
+    "body": "Dear Customer,\n\nThis is to inform you that invoice #98324 for the amount of $1,299.00 is due today. This order was placed on your online account for a new software product.\n\nIf you did not place this order, you need to report it immediately at:\nhttp://www.invoice-dispute-service.com/form\n\nProvide your name, address, phone number, and credit card information to help us remove this charge. Even if you believe this was sent in error, you still need to reply.\n\nFailure to respond within 2 business days will result in the amount being sent to collections.\n\nBest regards,\nBilling Service Company\nwww.billing-online-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Congratulations - You Qualify For New Credit Program",
+    "body": "Dear Applicant,\n\nWe wish to inform you that you have been pre-approved for our new credit program with a limit of $50,000. This is the best credit offer available online today.\n\nTo receive your credit card, you need to fill out the form below:\nhttp://www.credit-approval-online.com/apply\n\nInformation needed:\n- Full Name\n- Home Address\n- Phone Number\n- Email Address\n- Current Credit Card Number\n\nOur service helps people with all types of credit. Even if your credit score is low, you can still qualify. Reply today and save on interest per month.\n\nBest,\nCredit Marketing Company\nwww.new-credit-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Computer Is At Risk - Download Security Software",
+    "body": "WARNING: Your computer has been infected!\n\nOur online security service has detected that your computer needs new security software. If you do not install it today, your personal information including your name, address, and credit card numbers could be at risk.\n\nDownload the software now from our web site:\nhttp://www.security-software-download.com\n\nThis program is available at the best price of $29.99 per month. Even business and government computers need this protection.\n\nTo order, send your name, email address, phone number, and credit card information. The software will be sent to you within one day.\n\nSave your computer today. Reply now for help.\n\nBest,\nOnline Security Software Company\nwww.computer-security-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Remove Your Name From Public Records - Act Now",
+    "body": "Dear Citizen,\n\nDid you know that your name, home address, phone number, and email are available on public web sites for anyone to find? People can see your information online right now.\n\nOur new service helps you remove your personal information from marketing lists and online addresses. Visit our site today:\n\nhttp://www.remove-public-records.com/form\n\nTo get started, we need your full name, home address, email address, phone number, and credit card number. The price is only $19.99 per month.\n\nThis government-approved program is the best way to save your privacy. Reply today or send an email to know more.\n\nBest regards,\nPrivacy Service Company\nwww.remove-info-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Exclusive Online Business Opportunity - Start Today",
+    "body": "Hello,\n\nAre you one of those people who wish to start their own online business? Our new marketing program can help you earn $100,000 per month from home!\n\nFirst, visit our web site to see the business plan:\nhttp://www.online-business-opportunity.com\n\nWe need people in every state to join our company. The product sells itself and even new members can find success in just days.\n\nTo receive the business kit, send us your name, address, phone number, and credit card number. The price for the starter kit is the best available online today.\n\nSave time and money. Order now!\n\nBest,\nHome Business Marketing Company\nwww.home-business-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Life Insurance Policy Update Required",
+    "body": "Dear Policyholder,\n\nYour life insurance policy needs to be updated with new information. Our company requires all people to verify their insurance details as part of a new government program.\n\nPlease go to our online form to update your information:\nhttp://www.life-insurance-update.com/form\n\nYou will need to send your name, home address, phone number, email address, and credit card number. This service is available for a limited time only.\n\nIf you do not reply within one month, your insurance will be removed from our list and you will lose your coverage.\n\nBest regards,\nLife Insurance Service Company\nwww.insurance-online-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Final Notice - Account Suspension in 24 Hours",
+    "body": "FINAL NOTICE\n\nDear Account Holder,\n\nYour online account will be suspended and removed within 24 hours unless you verify your information today. This email was sent as a last report before your account is permanently closed.\n\nVerify now at: http://www.account-verify-final.com/form\n\nWe need your name, email address, phone number, home address, and credit card on file. Even if you have previously sent this information, our new program requires it again.\n\nDo not ignore this email. One click can save your account.\n\nReply immediately for help.\n\nBest,\nAccount Service Company\nwww.account-suspension-help.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Cheap Medication Available Online - Best Price",
+    "body": "Dear Customer,\n\nWe have the best prices on medication available online. Our company offers premium products at a price that even people on a budget can afford.\n\nVisit our web site to order today:\nhttp://www.cheap-meds-online.com\n\nAll products are sent to your home within days. We need your name, address, phone number, and credit card to process the order.\n\nNo prescription needed! Save up to 80% per month on life-saving medication.\n\nRemove yourself from this mailing list by clicking here if you do not wish to receive these emails.\n\nBest,\nOnline Pharmacy Marketing Company\nwww.online-pharmacy-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Web Site Design Service - Grow Your Business Online",
+    "body": "Dear Business Owner,\n\nDo you need a new web site for your business? Our company offers the best online marketing and web design service at a price you cannot find anywhere.\n\nWe help people and businesses go online with professional marketing software. Even if you have no web experience, our program makes it easy.\n\nVisit: http://www.web-design-service-best.com\n\nTo receive a free report on how to grow your business online, send us your name, email address, phone number, and company name. We also need your credit card for the software product order.\n\nOrder today and save! First month free.\n\nBest,\nWeb Marketing Company\nwww.business-web-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Confirm Your Mailing Address - Package Delivery",
+    "body": "Dear Customer,\n\nWe have a package to be sent to your home but we need to confirm your mailing address. Your order has been on hold and will be removed from our system if you do not reply today.\n\nPlease visit the following site to update your address:\nhttp://www.package-delivery-confirm.com/form\n\nInformation needed:\n- Name\n- Home Address\n- Phone Number\n- Email Address\n- Credit Card Number (for re-shipping service)\n\nEven one day of delay means your product will be sent back. We need people to confirm their addresses for our new online program.\n\nBest regards,\nDelivery Service Company\nwww.shipping-help-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Important State Government Report - Your Action Needed",
+    "body": "Dear Resident,\n\nThe State Government has issued a new report that affects people in your area. You need to review this report and submit your information online.\n\nAccess the report at: http://www.state-gov-report-online.com/form\n\nYou will need to provide your name, home address, phone number, email address, and credit card information. This government program is available for a limited time.\n\nPeople who do not reply within this month will be removed from the eligible list. Even if you are not sure, go see the form and find out if you qualify.\n\nSave this email and reply today.\n\nBest,\nState Government Service Program\nwww.government-report-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Earn Money Online - No Work Experience Needed",
+    "body": "Hello Friend,\n\nI wish to share the best online business opportunity with you. Our company needs people to work from home and earn $3,000 per month.\n\nNo experience needed. First, go to our web site:\nhttp://www.earn-money-home.com\n\nYou will receive marketing software and a list of products to sell online. Even people who have never done business can see results in days.\n\nTo get started today, send your name, address, phone number, and email. We also need your credit card number for the one-time program fee.\n\nThis new opportunity is available in every state. Save time and money!\n\nBest,\nOnline Marketing Company\nwww.home-earn-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "PayNow Service - Verify Your Account Details",
+    "body": "Dear PayNow Member,\n\nWe have detected a problem with your online account. To help protect your information, we need you to verify your account details immediately.\n\nClick the link below to log in and verify:\nhttp://www.paynow-verify-secure.com/form\n\nProvide your email address, name, home address, phone number, and credit card on file. Our new security program helps people save their accounts from unauthorized access.\n\nIf you do not complete this process within 2 days, your account will be removed.\n\nThis email was sent by the PayNow Service Company.\nwww.paynow-secure-service.com\n\nBest regards,\nPayNow Security Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Special Offer - Buy One Get One Free Online",
+    "body": "Dear Valued Customer,\n\nFor a limited time, our company is offering the best deal online. Buy one product and get one free! You will not find this price anywhere.\n\nBrowse our products at: http://www.best-deal-buy-one.com\n\nTo order, we need your name, home address, phone number, and credit card information. Your order will be sent within days.\n\nEven people who have not ordered from us before can receive this offer. Save money today with our new marketing program!\n\nReply to this email or visit our web site. First order ships free.\n\nTo remove yourself from this mailing list, send an email with REMOVE in the subject line.\n\nBest,\nOnline Product Company\nwww.special-deal-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Legal Action Notice - Respond Immediately",
+    "body": "IMPORTANT LEGAL NOTICE\n\nDear Sir/Madam,\n\nA report has been filed against you regarding an unpaid online account balance of $2,345.00. If you do not respond today, legal action will be taken by the state government.\n\nTo resolve this matter, visit:\nhttp://www.legal-notice-resolve.com/form\n\nYou need to provide your name, address, phone number, email, and credit card information to settle this account. Our company needs this information to help you.\n\nPeople who do not reply within 5 business days will be sent to collections. Even if you believe this was sent in error, you must respond.\n\nSave yourself from legal trouble. Reply now.\n\nBest,\nLegal Service Company\nwww.legal-action-help.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Secret Shopper Program - Earn $500 Per Day",
+    "body": "Dear Applicant,\n\nYou have been selected to join our new Secret Shopper program. This is a work from home opportunity where you can earn $500 per day.\n\nOur company needs people in every state to go to local businesses and report on their service. Even people with no work experience can do this from home.\n\nTo apply, visit: http://www.secret-shopper-program.com/form\n\nWe need your name, address, phone number, email, and credit card information to send you the first order.\n\nThis is the best online business available today. You will receive payment per month via check sent to your home.\n\nReply now to save your spot!\n\nBest,\nSecret Shopper Marketing Company\nwww.secret-shopper-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "New Software Update Available - Download Required",
+    "body": "Dear User,\n\nA new critical software update is available for your computer. Our online service has detected that your system needs this update immediately.\n\nDownload now: http://www.software-critical-update.com/download\n\nThis new program helps people protect their information from online threats. Even government and business computers are at risk.\n\nTo receive the update, we need to verify your name, email address, phone number, and credit card. The update is free for the first month, then $9.99 per month.\n\nDo not wait. People who do not update within days are at the best risk for data loss.\n\nBest,\nSoftware Update Service Company\nwww.update-software-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Debt Reduction Program - Save Thousands Today",
+    "body": "Dear Consumer,\n\nAre you one of the million people struggling with credit card debt? Our new government-approved program can help you save thousands of dollars.\n\nFind out how at: http://www.debt-reduction-program.com\n\nThis online service helps people reduce their credit card debt by up to 60 per cent. Even people with bad credit can qualify.\n\nTo receive a free report, send your name, home address, phone number, and email. We also need your credit card information to enroll you in the program.\n\nAvailable for a limited time. Order the program today and see results within one month.\n\nBest regards,\nDebt Service Marketing Company\nwww.debt-help-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Verify Your Social Security Number Online",
+    "body": "Dear Citizen,\n\nThe government needs you to verify your Social Security Number as part of a new online program. This is required for all people and must be completed today.\n\nGo to the following web address to complete the form:\nhttp://www.ssn-verify-gov-site.com/form\n\nYou will need to send your name, home address, phone number, email address, and credit card information for identity verification.\n\nIf you do not reply within 10 days, your benefits may be removed. Even if you have already sent this information, the new state program requires it again.\n\nBest,\nGovernment Service Program\nwww.ssn-verification-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Exclusive VIP Membership - Join Our Online Program",
+    "body": "Dear Prospective Member,\n\nYou have been selected to join our exclusive VIP online program. This is available to a limited number of people per month.\n\nAs a VIP member, you will receive:\n- Best prices on all products\n- Free software downloads\n- Marketing tools for your business\n- Help from one dedicated service person\n\nJoin now at: http://www.vip-exclusive-program.com\n\nTo receive your membership, send your name, address, phone number, email, and credit card information. The first month is free.\n\nDo not remove this email. Reply today!\n\nBest wishes,\nVIP Service Company\nwww.vip-online-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Package Returned - Update Delivery Information",
+    "body": "Dear Customer,\n\nYour online order could not be delivered and has been returned to our company. The address on file does not match our mailing list records.\n\nTo update your delivery information and receive your product, visit:\nhttp://www.delivery-update-form.com\n\nWe need your name, new home address, phone number, and credit card number to re-send the order. This must be completed within 5 days or the order will be permanently removed.\n\nIf you need help, reply to this email today. Our service team is available online.\n\nBest,\nOnline Delivery Company\nwww.delivery-service-help.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Congratulations On Your New Home Loan Approval",
+    "body": "Dear Applicant,\n\nWe wish to inform you that you have been approved for a new home loan at the best interest rate available.\n\nLoan Details:\n- Amount: $350,000\n- Rate: 2.5% per month\n- No credit check required\n\nTo receive your loan, go to our web site:\nhttp://www.home-loan-approval.com/form\n\nProvide your name, home address, phone number, email, and credit card information. This new government program helps people buy a home even with bad credit.\n\nReply today. This offer is available for a limited time.\n\nBest,\nHome Loan Service Company\nwww.loan-online-program.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Email Is On Our Remove List - Confirm",
+    "body": "Dear Subscriber,\n\nYou have been placed on our remove list. To complete the removal of your email from our mailing addresses, click the link below:\n\nhttp://www.confirm-email-remove.com/form\n\nWe need your name, email address, phone number, and home address to process your request. This helps our company service people who wish to manage their online mailing list preferences.\n\nIf you do not confirm within one month, your email will remain on the list and you will continue to receive marketing content.\n\nThis program is available at no price.\n\nBest regards,\nMailing List Company\nwww.email-remove-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Urgent: Wire Transfer Confirmation Needed",
+    "body": "Dear Account Holder,\n\nA wire transfer of $25,000 has been initiated from your online account. If you did not authorize this, you need to report it immediately.\n\nClick here to cancel: http://www.wire-transfer-cancel.com/form\n\nYou will need to provide your name, credit card number, phone number, home address, and email to help us reverse this transaction.\n\nEven one day of delay could result in the permanent loss of your money. Our service company needs your information today to save your account.\n\nPeople who do not respond within 24 hours will not be eligible for a refund per our program policy.\n\nBest,\nWire Transfer Service\nwww.wire-cancel-help.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Online Survey - Win a $1000 Gift Card Today",
+    "body": "Dear Participant,\n\nYou have been selected to take a short online survey. Complete it today and receive a $1,000 gift card sent to your home!\n\nStart the survey here: http://www.online-survey-prize.com\n\nThis new marketing program helps our company find out what people need. The survey takes just 5 minutes of your time.\n\nAt the end, you will need to provide your name, address, phone number, email, and credit card information to receive your prize.\n\nEven people who do not finish the full survey can see prizes. Best of all, it is completely free!\n\nReply now or visit our web site.\n\nBest,\nSurvey Marketing Service\nwww.survey-prize-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Domain Name Is About To Expire - Renew Now",
+    "body": "URGENT: Domain Expiration Notice\n\nDear Web Site Owner,\n\nYour domain name is about to expire. If you do not renew it today, it will be removed from the web and made available to other people.\n\nRenew now at: http://www.domain-renew-service.com/form\n\nTo process the renewal, we need your name, business name, address, phone number, email, and credit card information. The price is $39.99 per month.\n\nOur company is the best online service to help you save your web site. Even if your domain was registered with a different company, we can help.\n\nDo not lose your online address. Reply today.\n\nBest,\nDomain Service Marketing Company\nwww.domain-renewal-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Claim Your Government Stimulus Check Online",
+    "body": "Dear Taxpayer,\n\nThe state government has approved a new stimulus program and you are eligible to receive a check for $2,800.00. One million people will receive this benefit.\n\nTo claim your check, fill out the form online at:\nhttp://www.gov-stimulus-check.com/form\n\nYou need to provide your name, home address, phone number, email address, and credit card information for verification. This new government program is the best way for people to receive financial help.\n\nEven people who did not file taxes can apply. Reply today - this offer is available for a limited time of 30 days.\n\nBest,\nGovernment Stimulus Service\nwww.stimulus-program-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Important: Your Online Banking Session Expired",
+    "body": "Dear Customer,\n\nYour online banking session has expired and we need you to verify your information. For your security, our new program requires all people to re-confirm their account details.\n\nLog in here: http://www.banking-session-verify.com/form\n\nInformation needed:\n- Full Name\n- Home Address\n- Phone Number\n- Email Address\n- Credit Card Number\n- Account Number\n\nIf you do not complete this within 3 days, your account will be removed from our service. Reply to this email for help.\n\nWe sent this email to all people on our mailing list.\n\nBest regards,\nOnline Banking Company\nwww.banking-verify-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Marketing Partnership - Earn Commission Per Sale Online",
+    "body": "Dear Entrepreneur,\n\nOur company is looking for marketing partners to sell our products online. You can work from home and earn commission per sale.\n\nThe business model is simple:\n1. Go to our web site and order the starter kit\n2. Receive marketing software and product list \n3. Find people online who need our products\n4. Earn the best commission available today\n\nVisit: http://www.marketing-partner-program.com\n\nSend us your name, address, phone number, email, and credit card number. The starter kit is $99.99 and will be sent to your home.\n\nEven new people can see results in days. Save time and money with our program.\n\nBest,\nPartner Marketing Company\nwww.partner-online-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Warning: Your Information Found On The Dark Web",
+    "body": "ALERT: Your personal information has been found online!\n\nDear User,\n\nOur web monitoring service has detected that your name, email address, and phone number are available on the dark web. People can use this information for credit card fraud.\n\nTo help protect yourself, visit our site today:\nhttp://www.dark-web-protection.com/form\n\nOur new online program scans the web and helps remove your information from all addresses and mailing lists. We need your name, home address, phone number, email, and credit card number.\n\nThe price for this service is $14.99 per month. This is the best protection available today.\n\nSave your information now. Reply immediately.\n\nBest,\nDark Web Monitoring Company\nwww.web-protection-service.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Re: Your Job Application - Offer Available",
+    "body": "Dear Applicant,\n\nThank you for your recent job application. We wish to inform you that a new position is available at our company. You can work from home and earn $4,000 per month.\n\nTo know more about this work opportunity, visit:\nhttp://www.job-offer-online.com/form\n\nPlease send your name, home address, phone number, email, and credit card number for the background check program fee.\n\nThis is the best online job available today. Even people with no experience can start immediately. First come, first served - reply today.\n\nSent by the Business Service Company\nwww.job-offer-service.com\n\nBest,\nHR Marketing Department",
+    "label": "phishing"
+  },
+  {
+    "subject": "Free Credit Report - Check Your Score Online Now",
+    "body": "Dear Consumer,\n\nDid you know you can now check your credit report for free? Our online service helps people find out their credit score and save money on insurance and loans.\n\nGet your free report at: http://www.free-credit-report-now.com\n\nAll we need is your name, home address, phone number, email, and credit card information (you will not be charged).\n\nEven people with bad credit can benefit from this new program. See your score today and know where you stand.\n\nTo remove your email from our mailing list, reply with REMOVE in the subject.\n\nBest,\nCredit Report Marketing Company\nwww.credit-score-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Charity Donation Request - Help People In Need",
+    "body": "Dear Friend,\n\nWe wish to reach out to kind people like you for help. Our company supports those in need through a new online donation program.\n\nOne million families need your support today. Even a small donation per month can save a life.\n\nTo make a tax-deductible donation, visit:\nhttp://www.charity-donate-online.com/form\n\nWe need your name, home address, phone number, email, and credit card information. The government recognizes our program, and you will receive a report for your tax return.\n\nThis is the best way to help people. Visit our web site today and see how you can make a difference.\n\nBest wishes,\nCharity Service Company\nwww.online-charity-help.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Subscription Auto-Renewal - Update Payment",
+    "body": "Dear Subscriber,\n\nYour online subscription service is due for auto-renewal. We need you to update your credit card information to continue receiving our product.\n\nUpdate your information at: http://www.subscription-renew-update.com/form\n\nPlease provide your name, home address, phone number, email, and new credit card number. If you do not update within 5 days, your account will be removed from the program.\n\nOur company provides the best online service available. Even people who wish to cancel need to fill out the form.\n\nReply today or go to our web site for help.\n\nSent by Subscription Service\nwww.subscription-update-online.com\n\nBest,\nBilling Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Exclusive Travel Deal - Save 75% This Month",
+    "body": "Dear Traveler,\n\nBook now and save 75% on the best travel deals available online! Our company offers exclusive prices that people will not find on any other web site.\n\nSee all destinations at: http://www.travel-deal-exclusive.com\n\nTo receive the deal, order today and send us your name, home address, phone number, email, and credit card information. The price is available this month only.\n\nEven business travelers can save with our new program. We help people find the best online deals.\n\nFirst time customers receive an additional discount per booking.\n\nReply now or visit our site.\n\nBest,\nTravel Marketing Service Company\nwww.travel-deals-online.com",
+    "label": "phishing"
+  },
+  {
+    "subject": "Monthly Newsletter - Industry Updates and Company News",
+    "body": "Dear Team,\n\nWelcome to this month's company newsletter. Here are the latest updates for our business:\n\n1. New Product Launch: Our company is excited to announce a new software product that will be available online next month. Visit our web site at www.techforward.com to find more information.\n\n2. Service Update: We have updated our online service program to help people find the best solutions for their business needs.\n\n3. Marketing Report: The quarterly marketing report shows strong growth. See the full report on the company site.\n\n4. Employee of the Month: Congratulations to Sarah Johnson for her outstanding work in the customer service department.\n\nIf you have questions, reply to this email or call the office phone number.\n\nBest regards,\nTechForward Company Communications\nwww.techforward.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Your Order Confirmation #TF-78234",
+    "body": "Dear Customer,\n\nThank you for your order! Here is your order confirmation:\n\nOrder Number: TF-78234\nProduct: Business Software Suite\nPrice: $149.99\nShipping: Sent to your home address on file\nDelivery: 5-7 business days\n\nYou can track your order online at www.techforward.com/orders\n\nIf you need to make changes, reply to this email or call our service number at 1-800-555-0123. Our help team is available per business days, Monday through Friday.\n\nTo remove yourself from our mailing list, visit www.techforward.com/email-preferences\n\nBest regards,\nTechForward Online Store\nwww.techforward.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Invitation to Join Our Professional Mailing List",
+    "body": "Dear Professional,\n\nWe would like to invite you to join our business mailing list. People on our list receive monthly updates about new products, industry news, and marketing insights.\n\nTo join, visit our web site at www.bizinsight.com/subscribe and enter your name and email address.\n\nOur program helps business people stay informed about the best practices available online. You can remove yourself from the list at any time.\n\nWe respect your privacy and will not send your information to any other company. Even your email addresses are kept secure.\n\nBest regards,\nBizInsight Marketing Team\nwww.bizinsight.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Meeting Reminder - Project Review Tomorrow",
+    "body": "Hi Team,\n\nThis is a reminder that we have a project review meeting scheduled for tomorrow at 10:00 AM. Please find the agenda below:\n\n1. Product development update\n2. Marketing report review\n3. New online service features\n4. Business plan for next month\n5. Customer service improvements\n\nPlease reply to confirm your attendance. If you need to join online, the web link will be sent one hour before the meeting.\n\nThe meeting will take place at the home office, Conference Room B. People who cannot attend in person can call in using the phone number on the calendar invite.\n\nBest,\nJames Wilson\nProject Manager\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Welcome to Our Online Service Platform",
+    "body": "Dear New Member,\n\nWelcome to BrightCloud! We are glad you have joined our online service platform. Here is some information to help you get started:\n\n- Your account has been set up with the email address you provided\n- To find your way around, visit our help center at www.brightcloud.com/help\n- Our software is available on web, phone, and home computer\n\nAs a new member, you will receive the best features of our program for the first month at no extra price.\n\nIf you ever wish to remove your account or change your mailing preferences, go to www.brightcloud.com/settings\n\nOur customer service team is available to help you today and every business day.\n\nBest regards,\nBrightCloud Company\nwww.brightcloud.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Quarterly Insurance Review - Schedule Your Appointment",
+    "body": "Dear Policyholder,\n\nIt is time for your quarterly insurance review. Our company recommends that all people review their life and home insurance coverage at least once per year.\n\nTo schedule your appointment, you can:\n- Reply to this email with your preferred time\n- Call our office at the phone number below\n- Visit our web site at www.safeguardinsurance.com/appointments\n\nDuring the review, we will go over your current insurance program, help you find the best coverage available, and see if any changes need to be made.\n\nPlease have your policy number and address information ready.\n\nBest regards,\nSarah Mitchell\nSafeguard Insurance Company\nPhone: 1-800-555-0456\nwww.safeguardinsurance.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "New Software Update Available - Version 4.2",
+    "body": "Dear User,\n\nA new software update (Version 4.2) is now available for download. This update includes:\n\n- Improved online performance\n- New marketing analytics features\n- Better email integration\n- Updated security program\n\nTo update, open the software on your computer and go to Help > Check for Updates. You can also find the latest version on our web site at www.dataflow.com/downloads\n\nThis update is available at no additional price for all people who have an active subscription. If you need help, our service team can be reached by phone or email.\n\nBest regards,\nDataFlow Software Company\nwww.dataflow.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Your Monthly Credit Card Statement",
+    "body": "Dear Cardholder,\n\nYour monthly credit card statement is now available online. Here is a summary:\n\nStatement Period: February 1 - February 28\nNew Charges: $1,234.56\nPayments Received: $800.00\nBalance: $434.56\nMinimum Payment Due: $25.00\nDue Date: March 15\n\nTo view your full statement, log in to your account at www.premiercredit.com\n\nIf you see any charges you do not know about, please call our service number at 1-800-555-0789.\n\nTo go paperless and save time, update your mailing preferences in your online account settings.\n\nBest regards,\nPremier Credit Company\nwww.premiercredit.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Job Posting - Marketing Manager Position Available",
+    "body": "Dear Colleagues,\n\nWe are pleased to announce that a new Marketing Manager position is available at our company. If you know people who might be interested, please share this information.\n\nPosition: Marketing Manager\nLocation: Home Office / Online (Remote)\nSalary: $75,000 per year\n\nRequirements:\n- 5+ years of work experience in marketing\n- Knowledge of online business and web marketing\n- Strong email and phone communication skills\n- Experience with marketing software and content management\n\nTo apply, send your resume and name to hr@globaltech.com or visit our web site at www.globaltech.com/careers\n\nApplication deadline: End of this month.\n\nBest regards,\nHuman Resources\nGlobalTech Company\nwww.globaltech.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Government Service Announcement - New Online Portal",
+    "body": "Dear Resident,\n\nThe State Government is pleased to announce a new online portal to help people access government services. The portal is now available at www.stategov.gov/portal\n\nServices available online include:\n- Report a change of address\n- Find information about state programs\n- Apply for government insurance\n- Order official documents\n- See business licensing information\n\nThis new program saves people time by allowing them to complete forms online instead of visiting a government office.\n\nFor help, call our phone number: 1-800-555-0111 or send an email to help@stategov.gov\n\nBest regards,\nState Government Service Department\nwww.stategov.gov",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Product Launch Event - You Are Invited",
+    "body": "Dear Valued Customer,\n\nWe wish to invite you to our new product launch event! Our company is introducing a new online software product that will help businesses with marketing, email, and web management.\n\nEvent Details:\nDate: April 15, 2026\nTime: 2:00 PM\nLocation: Online / Web Conference\n\nTo register, visit our site at www.innovatech.com/launch and enter your name and email address.\n\nThis event is available to all people on our mailing list. Even if you are not currently a customer, you are welcome to attend.\n\nThe best features of the new product will be demonstrated. Reply to save your spot today.\n\nBest regards,\nInnovaTech Company\nwww.innovatech.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Shipping Confirmation - Your Order Is On Its Way",
+    "body": "Dear Customer,\n\nGreat news! Your order has been sent and is on its way to your home address.\n\nOrder Details:\n- Order Number: BK-45123\n- Product: Business Software Pro\n- Price: $89.99\n- Estimated Delivery: 3-5 business days\n\nTrack your package online at www.bookmart.com/tracking\n\nIf you need to update your mailing address or have questions about your order, reply to this email or call our service phone number at 1-800-555-0234.\n\nThank you for shopping with us. We help people find the best products available.\n\nBest regards,\nBookMart Online Company\nwww.bookmart.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Annual Report Published - Company Performance Update",
+    "body": "Dear Stakeholders,\n\nWe are pleased to share our company's annual report for the fiscal year. The full report is available on our web site at www.meridiangroup.com/report\n\nKey Highlights:\n- Revenue grew by 15 per cent compared to last year\n- New online business segment launched\n- Over one million people now use our service\n- Expanded marketing program in three new states\n- Best customer satisfaction scores in company life\n\nThe report includes information about our product line, government partnerships, and plans for the new fiscal year.\n\nIf you need a printed copy sent to your home address, reply with your name and mailing address.\n\nBest regards,\nMeridian Group Company\nwww.meridiangroup.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Customer Service Follow-Up - How Was Your Experience",
+    "body": "Dear Customer,\n\nThank you for contacting our customer service team today. We wish to follow up and make sure your issue was resolved.\n\nIf you need additional help, you can:\n- Reply to this email\n- Call our phone number: 1-800-555-0567\n- Visit our web site at www.clearview.com/help\n- Find answers in our online knowledge base\n\nYour feedback helps us provide the best service to all people. If you have time, please take our short survey at www.clearview.com/survey\n\nTo manage your email preferences or remove yourself from our mailing list, visit www.clearview.com/preferences\n\nBest regards,\nClearView Customer Service Company\nwww.clearview.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Reminder: Insurance Premium Payment Due This Month",
+    "body": "Dear Policyholder,\n\nThis is a friendly reminder that your insurance premium payment is due this month.\n\nPolicy Details:\n- Policy Number: LI-892345\n- Type: Life Insurance\n- Premium: $125.00 per month\n- Due Date: March 25, 2026\n\nYou can make your payment online at www.atlanticinsurance.com/payments or send a check to our business address.\n\nIf you need to update your home address, phone number, or email, please call our service team or visit our web site.\n\nWe help people protect what matters most in life.\n\nBest regards,\nAtlantic Insurance Company\nwww.atlanticinsurance.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Team Building Event - Save the Date",
+    "body": "Hello Everyone,\n\nWe wish to announce our annual team building event! This is one of the best days of the year for our company.\n\nEvent Details:\nDate: May 10, 2026\nTime: 9:00 AM - 5:00 PM\nLocation: Company Home Office, Building A\n\nActivities include:\n- Business strategy games\n- Marketing challenge\n- Online trivia\n- Product design competition\n\nPlease reply to this email with your name to confirm attendance. Even people from remote offices can join online.\n\nLunch and refreshments will be available at no price.\n\nBest,\nHR Service Department\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "New Online Course Available - Business Marketing 101",
+    "body": "Dear Professional,\n\nA new online course is now available: Business Marketing 101. This program helps people learn the best marketing practices for their business.\n\nCourse Highlights:\n- Web and email marketing strategies\n- How to find and reach new people online\n- Content creation and product marketing\n- Using software tools for business\n- Online advertising per budget\n\nEnroll today at www.learnhub.com/courses and see the full list of available programs.\n\nThe price for this course is $49.99, or save 20% if you order before the end of this month.\n\nFirst time learners receive one free module.\n\nBest regards,\nLearnHub Online Company\nwww.learnhub.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Password Successfully Changed - Account Update",
+    "body": "Dear User,\n\nThis email confirms that your password has been successfully changed. If you made this change, no further action is needed.\n\nAccount Details:\n- Email: your registered email address\n- Time of change: Today at 3:45 PM\n- Device: Home Computer\n\nIf you did not make this change, please contact our service team immediately:\n- Phone: 1-800-555-0890\n- Email: security@cloudnet.com\n- Web: www.cloudnet.com/help\n\nOur program helps people keep their online information safe. You can find more security tips on our site.\n\nBest regards,\nCloudNet Service Company\nwww.cloudnet.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Weekly Marketing Report - Campaign Performance",
+    "body": "Hi Team,\n\nHere is the weekly marketing report for our online campaigns:\n\nEmail Campaign:\n- Sent to 50,000 people on our mailing list\n- Open rate: 22%\n- Best performing subject line: New Product Available Now\n\nOnline Advertising:\n- Web site visits: 125,000\n- New signups: 3,200 per week\n- Order conversion rate: 4.5%\n\nSocial Media:\n- Content engagement up 15%\n- New followers this month: 8,500\n\nPlease review and let me know if you need more information. Find the full report on our company site at www.acmecorp.com/marketing\n\nReply with questions.\n\nBest,\nMark Stevens\nMarketing Manager\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Invoice #INV-2026-0312 - Payment Received",
+    "body": "Dear Customer,\n\nThank you for your payment. Here is your receipt:\n\nInvoice Number: INV-2026-0312\nProduct: Online Business Suite\nPrice: $299.99\nPayment Method: Credit Card ending in 4521\nDate: March 3, 2026\nStatus: Paid\n\nYour software license has been activated and sent to your email address. To download, visit our web site at www.prosoft.com/downloads\n\nIf you need help with the software program, our service team is available online and by phone.\n\nTo see all your orders, go to www.prosoft.com/account\n\nBest regards,\nProSoft Company\nwww.prosoft.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Community Newsletter - Local Events This Month",
+    "body": "Dear Neighbor,\n\nHere is your monthly community newsletter with local events and information:\n\nUpcoming Events:\n1. State Park Clean-Up Day - March 15\n2. Small Business Marketing Workshop - March 20\n3. Government Town Hall Meeting - March 25\n4. Online Safety Program for Families - March 28\n\nCommunity News:\n- New home recycling program available\n- Updated list of local service providers on our web site\n- People looking for work can find job listings online\n\nFor more information, visit www.oakvillecommunity.org or call our phone number.\n\nTo remove your address from this mailing list, reply with your name and request.\n\nBest regards,\nOakville Community Service\nwww.oakvillecommunity.org",
+    "label": "legitimate"
+  },
+  {
+    "subject": "IT Department Notice - Software Licenses Renewal",
+    "body": "Dear Employees,\n\nThe IT Department needs to inform everyone that our company software licenses are up for renewal this month. Here is what you need to know:\n\n1. All business software will be updated to the new version\n2. The online email program will have new features available\n3. Marketing tools will receive a content update\n4. Web-based applications will see improved performance\n\nNo action is needed from your end. The updates will be sent to your work computer automatically.\n\nIf you have questions, reply to this email or call the IT help desk at our internal phone number.\n\nPeople who work from home should connect to the company network first.\n\nBest regards,\nIT Service Department\nwww.acmecorp.com/it",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Thank You For Your Business - Customer Appreciation",
+    "body": "Dear Valued Customer,\n\nWe wish to thank you for being one of our best customers. Your business means a lot to us.\n\nAs a token of appreciation, we would like to offer you:\n- 15% off your next online order\n- Free shipping sent to your home address\n- Access to our new product preview program\n\nUse code THANKYOU15 at www.qualitygoods.com when you order.\n\nWe help people find the best products at the right price. Even after all these years, our service commitment remains the same.\n\nIf you need help or have questions, reply to this email or call our phone number.\n\nBest regards,\nQuality Goods Company\nwww.qualitygoods.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Webinar Registration Confirmation - Digital Marketing",
+    "body": "Dear Registrant,\n\nThank you for registering for our upcoming webinar: Digital Marketing for Business Growth.\n\nWebinar Details:\n- Date: March 20, 2026\n- Time: 1:00 PM\n- Platform: Online via our web site\n- Duration: One hour\n\nWhat you will learn:\n- How to find your target audience online\n- Email marketing best practices\n- Content that helps people engage\n- Software tools for marketing\n\nThe webinar link will be sent to your email address one day before the event.\n\nIf you need to cancel, reply to this email with your name.\n\nBest regards,\nDigital Marketing Program\nwww.marketpro.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Office Relocation Notice - New Business Address",
+    "body": "Dear Clients and Partners,\n\nWe are pleased to inform you that our company is moving to a new home office location. Here are the details:\n\nNew Address: 1250 Business Park Drive, Suite 400\nState: California\nEffective Date: April 1, 2026\nPhone Number: 1-800-555-0345 (same)\n\nOur online services will remain available at www.peakperformance.com with no interruption. You can still find all information and order products on our web site.\n\nPlease update your mailing list and contact addresses. If you need to send any correspondence, use the new address after the first of the month.\n\nWe look forward to serving people from our new location.\n\nBest regards,\nPeak Performance Company\nwww.peakperformance.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Subscription Renewal Confirmation",
+    "body": "Dear Subscriber,\n\nYour subscription has been successfully renewed. Here are the details:\n\nSubscription: Online Business News\nPrice: $9.99 per month\nRenewal Date: March 1, 2026\nNext Billing Date: April 1, 2026\nPayment: Credit card on file\n\nYou can manage your subscription at www.biznews.com/account\n\nOur service provides the best business news, marketing updates, and product information available online. People in every state rely on us to stay informed.\n\nTo remove yourself from our mailing list or cancel, visit www.biznews.com/preferences\n\nBest regards,\nBizNews Online Company\nwww.biznews.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Feedback Request - Help Us Improve Our Service",
+    "body": "Dear Customer,\n\nWe wish to hear from you! As one of the people who recently used our service, your feedback is important to us.\n\nPlease take a moment to reply to this email with your thoughts, or visit our online survey at www.brightpath.com/feedback\n\nWe want to know:\n- How would you rate our product?\n- Was the price fair for the service received?\n- Did our team help you find what you needed?\n- Would you recommend our company to other people?\n\nYour name and information will be kept confidential. Even anonymous feedback is welcome.\n\nThis helps us provide the best business service available.\n\nBest regards,\nBrightPath Service Company\nwww.brightpath.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Holiday Schedule - Office Hours This Month",
+    "body": "Hello Team,\n\nPlease note the updated office schedule for the upcoming holiday this month:\n\n- March 14: Office closes at 3:00 PM\n- March 15: Office closed (State Holiday)\n- March 16: Normal business hours\n\nPeople who work from home should follow the same schedule. Our online service will remain available, but response time may be longer.\n\nIf you have any urgent business needs, please send an email to the on-call team or call the emergency phone number.\n\nAll orders placed online will be processed the next business day. We wish everyone a safe and happy holiday.\n\nBest regards,\nOffice Service Administration\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Account Summary - Monthly Activity Report",
+    "body": "Dear Account Holder,\n\nHere is your monthly account activity report:\n\nAccount Summary for February 2026:\n- Online transactions: 23\n- Total spent: $1,567.89\n- Payments received: $2,000.00\n- Account balance: $432.11 credit\n- Number of order placed: 8\n\nTo see the full report, log in at www.firstnational.com/accounts\n\nIf you find any transactions you do not know about, call our service phone number at 1-800-555-0678. We help people resolve issues within one business day.\n\nYour monthly statement will be sent to your home address.\n\nBest regards,\nFirst National Company\nwww.firstnational.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "New Employee Onboarding - Welcome to the Team",
+    "body": "Dear New Team Member,\n\nWelcome to our company! We wish you the best as you start this new chapter in your life.\n\nHere is the information you need for your first day:\n\n1. Report to the home office, Building C, at 9:00 AM\n2. Bring your name badge and government ID\n3. Your email address and phone number will be set up by IT\n4. Online training program available at www.acmecorp.com/training\n\nDuring your first month, you will:\n- Meet people across the business\n- Learn our software and marketing tools\n- Receive a list of company service contacts\n- Find all forms on our web site\n\nReply to this email if you need help.\n\nBest regards,\nHR Onboarding Service\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Price List Update - New Product Catalog Available",
+    "body": "Dear Business Partner,\n\nOur updated price list and product catalog are now available. You can find the new catalog on our web site at www.supplydirect.com/catalog\n\nWhat is new:\n- Updated prices on all software products\n- New online ordering system\n- Best value bundles for business customers\n- Marketing materials available for download\n\nTo order any product from the new catalog, visit www.supplydirect.com/order or reply to this email with your company name and phone number.\n\nThe new prices go into effect this month. Save by ordering today.\n\nWe send updates to all people on our mailing list. To remove your email addresses, visit our site.\n\nBest regards,\nSupply Direct Company\nwww.supplydirect.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "System Maintenance Notice - March 10, 2026",
+    "body": "Dear Users,\n\nWe need to inform you that our online service will undergo scheduled maintenance on March 10, 2026, from 2:00 AM to 6:00 AM.\n\nDuring this time:\n- The web site and online program will be unavailable\n- Email service may be delayed\n- Software updates will be installed\n- New security features will be available after maintenance\n\nNo action is needed from your end. We recommend people save their work and log out before the maintenance time.\n\nIf you have questions, reply to this email or call our help desk phone number at 1-800-555-0901.\n\nWe do our best to keep downtime to a minimum.\n\nBest regards,\nIT Service Department\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Referral Program - Share and Save",
+    "body": "Dear Customer,\n\nDid you know our company has a referral program? Help us find new people and save on your next order!\n\nHow it works:\n1. Share your referral link with people you know\n2. When they order online for the first time, you both save\n3. You receive $25 credit per referral\n4. There is no limit on the number of referrals\n\nGet your unique link at www.trendmarket.com/referral\n\nOur program helps people discover the best products available. Even one referral per month can add up.\n\nReply to this email or visit our web site for more information. Your name and email address will be used for the program only.\n\nBest regards,\nTrendMarket Company\nwww.trendmarket.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Appointment Confirmation - March 12 at 2:00 PM",
+    "body": "Dear Patient,\n\nThis email confirms your appointment:\n\nDate: March 12, 2026\nTime: 2:00 PM\nLocation: 500 Health Center Drive, Suite 201\nProvider: Dr. Emily Chen\n\nPlease arrive 15 minutes early. You will need to:\n- Bring your insurance card\n- Fill out the new patient form (available at www.healthfirst.com/forms)\n- Provide your name, address, phone number, and email\n\nIf you need to reschedule, reply to this email or call our service phone number at 1-800-555-0234. We need at least one business day notice.\n\nPeople can also find health information on our web site.\n\nBest regards,\nHealth First Service\nwww.healthfirst.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Training Program Registration Open - Sign Up Today",
+    "body": "Dear Employees,\n\nRegistration is now open for our quarterly training program. Here are the available courses:\n\n1. Online Marketing Fundamentals\n2. Business Communication Skills\n3. New Software Product Training\n4. Email and Web Best Practices\n5. Government Compliance Program\n\nTo register, visit www.acmecorp.com/training and select the courses you wish to attend. Each course is one day and will be available online.\n\nPeople who completed last month's program can see their report on the training site. Even if you have taken a course before, the content has been updated.\n\nReply to this email with your name to know more.\n\nBest,\nTraining Service Department\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Donation Receipt - Thank You for Your Support",
+    "body": "Dear Donor,\n\nThank you for your generous donation to our program! Here is your receipt:\n\nDonation Amount: $100.00\nDate: March 2, 2026\nOrganization: Community Help Foundation\nPayment: Credit card ending in 3456\nTax Deductible: Yes\n\nYour support helps people in our community access government services, find information about insurance and credit programs, and receive help with life essentials.\n\nA full report of how donations are used is available on our web site at www.communityhelpfoundation.org/report\n\nIf you need this receipt sent to your home address, reply with your mailing information.\n\nBest regards,\nCommunity Help Foundation\nwww.communityhelpfoundation.org",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Security Update - Two-Factor Authentication Now Available",
+    "body": "Dear User,\n\nWe have a new security update to share with you. Two-factor authentication is now available for your online account.\n\nThis program adds an extra layer of security to help people protect their information. Here is how to set it up:\n\n1. Log in to your account at www.securegate.com\n2. Go to Settings > Security\n3. Find the Two-Factor Authentication option\n4. Enter your phone number to receive verification codes\n\nWe recommend all people enable this feature today. Even the best password can be compromised.\n\nIf you need help, visit our web site or reply to this email. Our service team is available per business days.\n\nBest regards,\nSecureGate Company\nwww.securegate.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Project Deadline Reminder - Deliverables Due Friday",
+    "body": "Hi Team,\n\nThis is a reminder that the following deliverables are due this Friday:\n\n1. Marketing report - content review complete\n2. Product web site update - new information pages\n3. Online order form - software testing\n4. Business plan document - final version\n5. Email campaign text - sent to review list\n\nPlease send your completed work to the project email address. If you need more time, reply today so we can discuss.\n\nPeople who have questions about the requirements can find the project brief on our web site at www.acmecorp.com/projects\n\nLet us do our best to meet the deadline.\n\nBest regards,\nLisa Thompson\nProject Manager\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Warranty Registration - Your New Product",
+    "body": "Dear Customer,\n\nThank you for purchasing our product! To register your warranty, please complete the online form at www.techserve.com/warranty\n\nYou will need the following information:\n- Your name and email address\n- Home address for service\n- Phone number\n- Product order number\n- Date of purchase\n\nRegistration helps people receive the best warranty service available. If your product needs repair, we can send a replacement to your address.\n\nThe warranty program is available at no additional price and lasts for one year.\n\nIf you need help, visit our web site or reply to this email.\n\nBest regards,\nTechServe Company\nwww.techserve.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Board Meeting Minutes - February 2026",
+    "body": "Dear Board Members,\n\nPlease find the minutes from our February board meeting:\n\n1. The company report shows revenue of $12 million for the quarter\n2. New online business strategy approved\n3. Government compliance program updated per state regulations\n4. Marketing budget increased by 10 per cent\n5. One new product line to launch in April\n6. Insurance and credit service contracts reviewed\n\nThe full minutes are available on our web site at www.meridiangroup.com/board\n\nPlease reply to this email if you have any corrections. Next meeting is scheduled for March 28.\n\nPeople who could not attend today can see the recording online.\n\nBest regards,\nBoard Service Secretary\nMeridian Group Company\nwww.meridiangroup.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Vendor Application - Submit Your Business Information",
+    "body": "Dear Prospective Vendor,\n\nThank you for your interest in becoming a vendor for our company. To apply, please complete the online form at www.retailchain.com/vendors\n\nYou will need to provide:\n- Company name and business address\n- Phone number and email address\n- Product list and price information\n- State business license number\n- Insurance documentation\n\nOur program helps people find the best vendors for our stores. We review all applications within one month.\n\nIf you have questions, reply to this email or visit our web site for more information about the application process.\n\nBest regards,\nVendor Service Department\nRetail Chain Company\nwww.retailchain.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Privacy Policy Update - What You Need to Know",
+    "body": "Dear User,\n\nWe are writing to inform you about an update to our privacy policy. Our company is committed to helping people understand how their information is used.\n\nKey changes:\n- How we collect and store your name, email, and address\n- Online data use for marketing purposes\n- Your right to remove your information from our mailing list\n- How we work with government and business partners\n\nThe full updated policy is available on our web site at www.dataprotect.com/privacy\n\nNo action is needed from your end. By continuing to use our service, you accept the new content.\n\nIf you wish to delete your account, visit www.dataprotect.com/settings or send an email to help@dataprotect.com\n\nBest regards,\nDataProtect Company\nwww.dataprotect.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Sales Report - Top Products This Month",
+    "body": "Hi Team,\n\nHere is the monthly sales report for our online store:\n\nTop Products by Order Volume:\n1. Business Software Pro - 1,234 orders\n2. Marketing Toolkit - 987 orders\n3. Online Email Manager - 876 orders\n4. Web Builder Program - 654 orders\n5. Content Management Software - 543 orders\n\nTotal Revenue: $2.3 million\nNew Customers: 3,456 people\nBest Performing State: California\nAverage Price Per Order: $89.50\n\nThe full report is available at www.acmecorp.com/sales\n\nSend me a reply if you need more information.\n\nBest,\nDavid Park\nSales Manager\nwww.acmecorp.com",
+    "label": "legitimate"
+  },
+  {
+    "subject": "Return and Refund Confirmation - Order #QG-11234",
+    "body": "Dear Customer,\n\nWe have received your returned product and your refund has been processed.\n\nRefund Details:\n- Order Number: QG-11234\n- Product: Online Business Software\n- Refund Amount: $159.99\n- Credit Card: Ending in 7890\n- Refund Time: 3-5 business days\n\nThe refund will be sent back to your original payment method. You should see the credit on your next statement.\n\nIf you need help finding a different product, visit our web site at www.qualitygoods.com or reply to this email with your name and phone number.\n\nWe wish to make every customer experience the best. Thank you for your business.\n\nBest regards,\nQuality Goods Service Company\nwww.qualitygoods.com",
+    "label": "legitimate"
+  }
+]
